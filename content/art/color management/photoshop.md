@@ -5,6 +5,13 @@ tags:
   - guide
 ---
 The following guide is a sub-article of [[color-precision|Achieving Color Precision]].
+
+> [!note] Important
+> The following guide has been tested and works with ArtCraft programs. Remember to re-open the document after changing Color Settings to reflect the changes.
+> 
+> As of writing selecting "Monitor Color" does not properly select the current monitor ICC profile so you may need to select the correct ICC profile of you monitor in the dropdown.
+> 
+> ![[photoshop.png]]
 ## Adobe Photoshop / Illustrator
 
 This one took a while to figure out because people online would explicitly say **not** to do this, and yet it ended up being the solution I needed.
